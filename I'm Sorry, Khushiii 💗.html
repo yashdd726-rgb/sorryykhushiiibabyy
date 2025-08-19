@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<!-- saved from url=(0084)file:///C:/Users/SHREE%20GANESHAY%20NAMAH/OneDrive/Desktop/sorry%20khushi/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I'm Sorry, Khushiii 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./I&#39;m Sorry, Khushiii 💗_files/css2" rel="stylesheet">
+  <style>
+    :root{
+      --pink-1:#fff0f6;
+      --pink-2:#ffe0eb;
+      --pink-3:#ffd1e8;
+      --pink-4:#ffb3d9;
+      --text:#4a1f2b;
+      --accent:#ff6fa9;
+      --white:#ffffff;
+      --shadow: 0 10px 30px rgba(255, 111, 169, .25);
+      --glass: rgba(255,255,255,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;
+      color:var(--text);
+      background: radial-gradient(1200px 800px at 10% 10%, var(--pink-2), transparent 60%),
+                  radial-gradient(1000px 900px at 90% 10%, var(--pink-3), transparent 60%),
+                  radial-gradient(900px 800px at 50% 90%, var(--pink-1), transparent 65%),
+                  linear-gradient(135deg, var(--pink-2), var(--pink-3));
+      overflow-x:hidden;
+    }
+    .wrap{
+      min-height:100%;
+      display:grid;
+      place-items:center;
+      padding:48px 16px;
+      position:relative;
+      isolation:isolate;
+    }
+
+    .hearts{
+      position:fixed;
+      inset:0;
+      overflow:hidden;
+      z-index:-1;
+      pointer-events:none;
+    }
+    .heart{
+      position:absolute;
+      bottom:-60px;
+      width:22px;
+      height:22px;
+      transform:rotate(45deg);
+      background:var(--accent);
+      opacity:0.14;
+      filter:blur(0.3px);
+      animation: floatUp linear infinite;
+    }
+    .heart::before, .heart::after{
+      content:"";
+      position:absolute;
+      width:22px;height:22px;
+      border-radius:50%;
+      background:var(--accent);
+    }
+    .heart::before{left:-11px;top:0}
+    .heart::after{left:0;top:-11px}
+    @keyframes floatUp{
+      0%{transform:translateY(0) rotate(45deg); opacity:0}
+      10%{opacity:.22}
+      90%{opacity:.22}
+      100%{transform:translateY(-110vh) rotate(45deg); opacity:0}
+    }
+
+    .card{
+      width:min(780px, 92vw);
+      background:var(--glass);
+      backdrop-filter: blur(10px) saturate(120%);
+      -webkit-backdrop-filter: blur(10px) saturate(120%);
+      border:1px solid rgba(255,255,255,.45);
+      border-radius:28px;
+      box-shadow: var(--shadow);
+      padding:28px 24px;
+    }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      font-weight:600;
+      font-size:14px;
+      letter-spacing:.2px;
+      color:#b01262;
+      background:linear-gradient(90deg,#ffe7f2,#ffd6ea);
+      border:1px solid #ffc6e1;
+      padding:8px 12px;
+      border-radius:999px;
+      box-shadow:0 2px 10px rgba(255, 111, 169, .25) inset;
+      animation: pop 800ms ease-out both 120ms;
+    }
+    @keyframes pop{
+      0%{transform:scale(.9);opacity:0}
+      100%{transform:scale(1);opacity:1}
+    }
+
+    h1{
+      font-size: clamp(28px, 5.5vw, 46px);
+      line-height:1.15;
+      margin:14px 0 10px;
+      font-weight:800;
+      letter-spacing:.4px;
+      background: linear-gradient(180deg, #b01262, #7a2e4d);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: fadeUp 700ms ease both;
+    }
+    @keyframes fadeUp{
+      from{transform:translateY(8px);opacity:0}
+      to{transform:translateY(0);opacity:1}
+    }
+    .subtitle{
+      font-size: clamp(16px, 2.8vw, 20px);
+      color:#6b3148;
+      opacity:.95;
+      margin:0 0 14px;
+      animation: fadeUp 700ms ease both 80ms;
+    }
+    .message{
+      font-size: clamp(15px, 2.5vw, 18px);
+      color:#5b3546;
+      background:linear-gradient(180deg, #fff7fb, #ffe8f3);
+      border:1px solid #ffd3e8;
+      border-radius:22px;
+      padding:18px 16px;
+      margin:18px 0 10px;
+      line-height:1.7;
+      box-shadow: var(--shadow);
+      animation: fadeUp 700ms ease both 140ms;
+    }
+    .type{
+      border-right: 2px solid var(--accent);
+      white-space:nowrap;
+      overflow:hidden;
+    }
+
+    .actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      margin-top:16px;
+    }
+    button{
+      appearance:none;
+      border:none;
+      padding:12px 18px;
+      border-radius:14px;
+      font-weight:700;
+      font-size:15px;
+      cursor:pointer;
+      box-shadow: var(--shadow);
+      transition: transform .12s ease, box-shadow .12s ease, background .2s ease;
+    }
+    .primary{
+      background:linear-gradient(135deg, #ffb3d9, #ff88c1);
+      color:#691a43;
+    }
+    .primary:hover{transform:translateY(-2px)}
+    .ghost{
+      background:rgba(255,255,255,.75);
+      color:#8a2b56;
+      border:1px solid #ffd3e8;
+    }
+    .ghost:hover{transform:translateY(-2px)}
+
+    .footer-note{
+      text-align:center;
+      font-size:13px;
+      color:#7f4960;
+      margin-top:14px;
+      opacity:.85;
+    }
+
+    .sparkle{
+      width:44px;height:44px;border-radius:50%;
+      background: radial-gradient(circle at 30% 30%, #fff, #ffdff0 50%, transparent 70%);
+      filter: blur(1px);
+      animation: sparkle 3s linear infinite;
+      position:absolute; top:12px; right:12px;
+      opacity:.7;
+    }
+    @keyframes sparkle{
+      0%{transform: rotate(0) scale(1)}
+      50%{transform: rotate(180deg) scale(1.1)}
+      100%{transform: rotate(360deg) scale(1)}
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts"><span class="heart" style="left: 57.761vw; animation-delay: 0.295383s; animation-duration: 9.06329s; width: 31.7377px; height: 31.7377px; opacity: 0.134314;"></span><span class="heart" style="left: 69.0297vw; animation-delay: 2.70057s; animation-duration: 10.5415s; width: 29.2511px; height: 29.2511px; opacity: 0.259105;"></span><span class="heart" style="left: 48.4506vw; animation-delay: 4.78s; animation-duration: 9.87577s; width: 30.2473px; height: 30.2473px; opacity: 0.172483;"></span><span class="heart" style="left: 19.9926vw; animation-delay: 1.25213s; animation-duration: 13.0674s; width: 18.6199px; height: 18.6199px; opacity: 0.100372;"></span><span class="heart" style="left: 40.0517vw; animation-delay: 1.85009s; animation-duration: 8.65898s; width: 25.4301px; height: 25.4301px; opacity: 0.188726;"></span><span class="heart" style="left: 24.393vw; animation-delay: 0.163139s; animation-duration: 14.2695s; width: 31.2327px; height: 31.2327px; opacity: 0.151701;"></span><span class="heart" style="left: 84.8802vw; animation-delay: 1.42434s; animation-duration: 8.58496s; width: 25.6665px; height: 25.6665px; opacity: 0.187663;"></span><span class="heart" style="left: 51.6232vw; animation-delay: 4.55624s; animation-duration: 12.7533s; width: 17.4364px; height: 17.4364px; opacity: 0.268277;"></span><span class="heart" style="left: 19.8204vw; animation-delay: 2.90295s; animation-duration: 14.8638s; width: 20.7101px; height: 20.7101px; opacity: 0.236162;"></span><span class="heart" style="left: 81.9909vw; animation-delay: 5.34229s; animation-duration: 9.1338s; width: 16.6804px; height: 16.6804px; opacity: 0.15765;"></span><span class="heart" style="left: 75.6934vw; animation-delay: 5.4904s; animation-duration: 14.6382s; width: 25.3197px; height: 25.3197px; opacity: 0.132881;"></span><span class="heart" style="left: 12.1444vw; animation-delay: 0.696957s; animation-duration: 10.178s; width: 28.4653px; height: 28.4653px; opacity: 0.119043;"></span><span class="heart" style="left: 66.1566vw; animation-delay: 4.64126s; animation-duration: 11.9751s; width: 17.0006px; height: 17.0006px; opacity: 0.213964;"></span><span class="heart" style="left: 21.5891vw; animation-delay: 3.94789s; animation-duration: 11.0502s; width: 33.5606px; height: 33.5606px; opacity: 0.196344;"></span><span class="heart" style="left: 54.8049vw; animation-delay: 4.42198s; animation-duration: 11.3498s; width: 18.3695px; height: 18.3695px; opacity: 0.267027;"></span><span class="heart" style="left: 32.6194vw; animation-delay: 3.14055s; animation-duration: 9.57616s; width: 17.1432px; height: 17.1432px; opacity: 0.237056;"></span><span class="heart" style="left: 6.27262vw; animation-delay: 1.97582s; animation-duration: 14.976s; width: 20.126px; height: 20.126px; opacity: 0.269134;"></span><span class="heart" style="left: 65.263vw; animation-delay: 3.55527s; animation-duration: 10.3614s; width: 27.8649px; height: 27.8649px; opacity: 0.203347;"></span><span class="heart" style="left: 37.9376vw; animation-delay: 4.06203s; animation-duration: 12.0491s; width: 25.7081px; height: 25.7081px; opacity: 0.155875;"></span><span class="heart" style="left: 73.9051vw; animation-delay: 0.271407s; animation-duration: 12.5529s; width: 17.3682px; height: 17.3682px; opacity: 0.26681;"></span><span class="heart" style="left: 93.6372vw; animation-delay: 3.28836s; animation-duration: 12.0815s; width: 19.8175px; height: 19.8175px; opacity: 0.184106;"></span><span class="heart" style="left: 3.06713vw; animation-delay: 1.12856s; animation-duration: 9.21533s; width: 21.891px; height: 21.891px; opacity: 0.149371;"></span><span class="heart" style="left: 57.6352vw; animation-delay: 5.34981s; animation-duration: 13.3716s; width: 24.4148px; height: 24.4148px; opacity: 0.12327;"></span><span class="heart" style="left: 68.3695vw; animation-delay: 0.64938s; animation-duration: 15.2602s; width: 25.7983px; height: 25.7983px; opacity: 0.212575;"></span><span class="heart" style="left: 93.8563vw; animation-delay: 0.176577s; animation-duration: 13.9415s; width: 28.8908px; height: 28.8908px; opacity: 0.118951;"></span><span class="heart" style="left: 52.6506vw; animation-delay: 4.40171s; animation-duration: 10.5951s; width: 33.6314px; height: 33.6314px; opacity: 0.185311;"></span><span class="heart" style="left: 99.2691vw; animation-delay: 4.72591s; animation-duration: 13.3873s; width: 27.2664px; height: 27.2664px; opacity: 0.105518;"></span><span class="heart" style="left: 73.3189vw; animation-delay: 5.25696s; animation-duration: 11.1969s; width: 21.083px; height: 21.083px; opacity: 0.132675;"></span></div>
+
+  <div class="wrap">
+    <div class="card">
+      <span class="sparkle" aria-hidden="true"></span>
+
+      <span class="badge">💗 A gentle apology</span>
+      <h1>Khushiii, I’m really, really sorry.</h1>
+      <p class="subtitle">I never want to hurt you, and I don’t want to lose the bond we share.</p>
+
+      <div class="message">
+        <span id="typed" class="type"></span>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="replay">Replay message</button>
+        <button class="ghost" id="toggleHearts">Pause hearts</button>
+      </div>
+
+      <p class="footer-note">Made with care, patience, and a whole lot of pink. Lo Siento. 🌸</p>
+    </div>
+  </div>
+
+  <script>
+    const hearts = document.getElementById('hearts');
+    const TOTAL = 28;
+    let heartsRunning = true;
+    for(let i=0;i<TOTAL;i++){
+      const h = document.createElement('span');
+      h.className='heart';
+      const left = Math.random()*100;
+      const delay = Math.random()*6;
+      const duration = 8 + Math.random()*8;
+      const size = 16 + Math.random()*18;
+      h.style.left = left + 'vw';
+      h.style.animationDelay = delay + 's';
+      h.style.animationDuration = duration + 's';
+      h.style.width = size+'px';
+      h.style.height = size+'px';
+      h.style.opacity = 0.10 + Math.random()*0.18;
+      hearts.appendChild(h);
+    }
+
+    document.getElementById('toggleHearts').addEventListener('click', function(){
+      heartsRunning = !heartsRunning;
+      hearts.style.animationPlayState = heartsRunning ? 'running' : 'paused';
+      hearts.querySelectorAll('.heart').forEach(h => h.style.animationPlayState = heartsRunning ? 'running' : 'paused');
+      this.textContent = heartsRunning ? 'Pause hearts' : 'Play hearts';
+    });
+
+    const lines = [
+      "Your presence has brightened my life.",
+      "I’m sorry for my wrong thinking and the hurt it caused.",
+      "I value our connection and I don’t want to lose it.",
+      "Khushiii, I don’t ever want to lose you.",
+      "I truly feel guilty for what I’ve done and for the thoughts that hurt you.",
+      "I’ve already opened up my heart to you, but deep inside I was scared.",
+      "Scared that you might get hurt because of me, or that you would change the way you see me.",
+      "Scared you might feel unsafe with me or even think about leaving.",
+      "But the truth is — you mean so much to me, and I never want to hurt you again.",
+      "Please forgive me, Khushiii. Lo Siento. 💗",
+      "I want you till my last breath. 💞"
+    ];
+
+    const span = document.getElementById('typed');
+    let iLine = 0, iChar = 0, typing = true, timer;
+
+    function type(){
+      if(iLine >= lines.length){ return; }
+      const current = lines[iLine];
+      if(iChar <= current.length){
+        span.textContent = current.slice(0, iChar);
+        iChar++;
+        timer = setTimeout(type, 38);
+      }else{
+        setTimeout(() => {
+          span.classList.remove('type');
+          setTimeout(() => span.classList.add('type'), 10);
+          span.textContent = "";
+          iLine++; iChar = 0;
+          type();
+        }, 900);
+      }
+    }
+    type();
+
+    document.getElementById('replay').addEventListener('click', () => {
+      clearTimeout(timer);
+      iLine = 0; iChar = 0; span.textContent = "";
+      type();
+    });
+  </script>
+
+
+</body></html>
